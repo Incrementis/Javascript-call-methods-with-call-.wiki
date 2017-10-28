@@ -59,7 +59,7 @@ The user interaction part should look like the content as seen below by starting
 
 ![ERROR: No image found!](https://github.com/Incrementis/Javascript-call-methods-with-call-/blob/master/wiki_images/Figure1.jpg)
 
-* Left mouse clicking the objects in shelf picture, the objects are put into the cart.
+* Left mouse clicking the objects in the shelf picture, the objects are put into the cart.
 
 * 🅱️ utton "_TAKE ALL_" puts all the seen objects into the cart at once
 
