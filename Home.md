@@ -23,7 +23,7 @@ The object which gets a method(function) is also known as the receiver object.
 It receives the function call or calls the function.
 
 Javascript has a range of inbound methods which could be overwritten, if a developer desires so by intention or accident. 
-The challenge here is that the lack of knowledge, of those methods name, rises the risk of overwritting them.
+The challenge here is that the lack of knowledge, of those method names, rises the risk of overwritting them.
 
 To counteract this, Javascript offers the method _**call**_.
 
