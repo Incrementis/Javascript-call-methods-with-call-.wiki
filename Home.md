@@ -31,7 +31,7 @@ Also with _**call**_, a method could call the properties of the receiver object,
 code example should explain: 
 
 ```javascript
-function method(a,b)
+function method()
 {
     //"this" means "Receiver" and "Property" 
     //is the specific property name of the receiver object "Receiver"
