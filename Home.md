@@ -49,7 +49,7 @@ method.call(Receiver);
 
 ```
 
-The method call could also be used for higher-order functions. An example should be found in the file
+The method _**call**_ could also be used for higher-order functions. An example should be found in the file
 "**call.js**". 
 
 In this file the _**Shelf**_ object`s method _**giveAll**_ is defined as a higher-order function.
