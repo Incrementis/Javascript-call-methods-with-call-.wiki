@@ -55,7 +55,7 @@ The method _**call**_ could also be used for higher-order functions. An example 
 In this file the _**Shelf**_ object`s method _**giveAll**_ is defined as a higher-order function.
 
 ## Content
-The user interaction part should look like the content as seen below by starting "index.html" in a web browser.
+The user interaction part should look like the content as seen below by starting "**index.html**" in a web browser.
 
 ![ERROR: No image found!](https://github.com/Incrementis/Javascript-call-methods-with-call-/blob/master/wiki_images/Figure1.jpg)
 
