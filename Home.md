@@ -52,7 +52,7 @@ method.call(Receiver);
 The method _**call**_ could also be used for higher-order functions. An example should be found in the file
 "**call.js**". 
 
-In this file the _**Shelf**_ object`s method _**giveAll**_ is defined as a higher-order function.
+In that file the _**Shelf**_ object`s method _**giveAll**_ is defined as a higher-order function.
 
 ## Content
 The user interaction part should look like the content as seen below by starting "**index.html**" in a web browser.
