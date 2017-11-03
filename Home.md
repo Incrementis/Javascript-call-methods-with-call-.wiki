@@ -1,5 +1,9 @@
 # Welcome to the Javascript-call-methods-with-call- wiki!
 
+<sub>This repository is part of a larger <a href="https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript">project!</a></sub>
+
+***
+
 Javascript has the method [_**call**_](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/call) which allows the user to give an object temporarily a method. 
 An example could look like as follows:
 
