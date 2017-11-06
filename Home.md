@@ -53,7 +53,7 @@ method.call(Receiver);
 
 ```
 
-The method _**call**_ could also be used for higher-order functions. An example should be found in the file
+The method _**call**_ could also be used for [higher-order functions](https://github.com/Incrementis/Javascript-higher-order-functions-/wiki). An example should be found in the file
 "**call.js**". 
 
 In that file the _**Shelf**_ object`s method _**giveAll**_ is defined as a higher-order function.
