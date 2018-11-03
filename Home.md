@@ -25,7 +25,7 @@ method.call(Receiver,"Hello ", "World!");
 method.call(this,"Second ", "Hello!");
 ```
 
-The object which gets temporarily a method(function) is also known as the receiver object. 
+The object which gets temporarily a method/function is also known as the receiver object. 
 It receives the function call or calls the function.
 
 Javascript has a range of inbound methods which could be overwritten, if a developer desires so by intention or accident. 
